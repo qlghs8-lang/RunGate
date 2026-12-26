@@ -1,0 +1,12 @@
+data/
+target/
+node_modules/
+dist/
+.browsers/
+*.log
+.env*
+secrets/
+*.key
+*.pem
+*.p12
+*.jks

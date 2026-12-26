@@ -1,0 +1,29 @@
+* {box-sizing:border-box}
+body {margin:0;background:#f2f5fa;color:#455773;font:14px/1.7 "Malgun Gothic",sans-serif}
+main {max-width:1180px;margin:auto;padding:24px 3vw}
+header {display:flex;align-items:center;justify-content:space-between;border-bottom:2px solid #223653}
+h1,h2,b {color:#152946}
+h1 {letter-spacing:-1px;margin:8px 0}
+h2 {font-size:18px;margin:0 0 16px}
+small {font-size:12px;font-weight:500;color:#456388}
+fieldset {border:none;margin:0;padding:0;min-width:0}
+section {background:white;border:1px solid #dde4ef;border-radius:16px;padding:clamp(14px,3vw,28px);margin-bottom:18px}
+.grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+article {padding:16px;background:#f5f8fc;border-radius:10px;overflow-wrap:anywhere}
+article b {font-size:17px}
+button,select {border:1px solid #cad5e7;padding:10px;border-radius:7px;font:inherit;cursor:pointer;max-width:100%;margin:4px;background:white;color:#203453}
+button {background:#254fbc;color:white;border-color:transparent;font-weight:bold}
+button:hover {background:#16388f}
+:disabled {opacity:.6;cursor:wait}
+p button {padding:2px 9px}
+strong {display:inline-block;font:700 12px/2 monospace;background:#e4ebf5;padding:0 8px;border-radius:6px}
+.PASS,.SIMULATED {background:#d5f5ea;color:#086149}
+.changed,.FAIL,.BLOCK,.BLOCKED {color:#904301;background:#fff1d9}
+.ERROR,[role=alert] {background:#ffe6ed;color:#a01240;padding:8px}
+.scroll {overflow:auto;margin-top:18px}
+table {width:100%;min-width:780px;border-collapse:collapse;font-size:13px}
+td,th {padding:10px;text-align:left;border-bottom:1px solid #dce3ee;max-width:280px}
+th {background:#eef3fa}
+summary {cursor:pointer;color:#254fbc;margin-top:16px}
+iframe {width:100%;height:610px;border:1px solid #dde4ef;pointer-events:none}
+@media(max-width:850px){.grid{grid-template-columns:1fr}select{margin-left:0}}

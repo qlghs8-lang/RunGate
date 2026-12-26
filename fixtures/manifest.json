@@ -1,0 +1,68 @@
+[
+  {
+    "id": "baseline",
+    "label": "정상 기준",
+    "description": "정상 상품 수정 페이지",
+    "file": "pages/baseline.html"
+  },
+  {
+    "id": "cosmetic",
+    "label": "디자인 변경",
+    "description": "CSS와 레이아웃 색상만 변경",
+    "file": "pages/cosmetic.html"
+  },
+  {
+    "id": "reorder",
+    "label": "순서 변경",
+    "description": "가격과 재고 영역 위치 교환",
+    "file": "pages/reorder.html"
+  },
+  {
+    "id": "price_missing",
+    "label": "가격 필드 삭제",
+    "description": "가격 입력 요소 누락",
+    "file": "pages/price_missing.html"
+  },
+  {
+    "id": "price_ambiguous",
+    "label": "가격 필드 중복",
+    "description": "동일한 라벨의 두 가격 요소",
+    "file": "pages/price_ambiguous.html"
+  },
+  {
+    "id": "price_repurposed",
+    "label": "가격 필드 의미 변경",
+    "description": "같은 라벨이나 name이 다른 업무 필드로 변경",
+    "file": "pages/price_repurposed.html"
+  },
+  {
+    "id": "stock_disabled",
+    "label": "재고 수정 비활성화",
+    "description": "재고 입력 요소 disabled",
+    "file": "pages/stock_disabled.html"
+  },
+  {
+    "id": "login_required",
+    "label": "인증 상태 만료",
+    "description": "인증 marker가 LOGIN_REQUIRED",
+    "file": "pages/login_required.html"
+  },
+  {
+    "id": "wrong_product",
+    "label": "다른 상품 페이지",
+    "description": "상품 P-999로 변경",
+    "file": "pages/wrong_product.html"
+  },
+  {
+    "id": "price_button_changed",
+    "label": "가격 저장 버튼 변경",
+    "description": "기존 버튼 이름이 없어짐",
+    "file": "pages/price_button_changed.html"
+  },
+  {
+    "id": "price_type_changed",
+    "label": "가격 필드 타입 변경",
+    "description": "number에서 text로 변경",
+    "file": "pages/price_type_changed.html"
+  }
+]

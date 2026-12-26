@@ -1,0 +1,146 @@
+[
+  {
+    "fixtureId": "baseline",
+    "operations": {
+      "PRICE_UPDATE": "PASS",
+      "STOCK_UPDATE": "PASS"
+    },
+    "changedRuleIds": [],
+    "requiredCodes": {}
+  },
+  {
+    "fixtureId": "cosmetic",
+    "operations": {
+      "PRICE_UPDATE": "PASS",
+      "STOCK_UPDATE": "PASS"
+    },
+    "changedRuleIds": [],
+    "requiredCodes": {}
+  },
+  {
+    "fixtureId": "reorder",
+    "operations": {
+      "PRICE_UPDATE": "PASS",
+      "STOCK_UPDATE": "PASS"
+    },
+    "changedRuleIds": [],
+    "requiredCodes": {}
+  },
+  {
+    "fixtureId": "price_missing",
+    "operations": {
+      "PRICE_UPDATE": "BLOCK",
+      "STOCK_UPDATE": "PASS"
+    },
+    "changedRuleIds": [
+      "PRICE_FIELD"
+    ],
+    "requiredCodes": {
+      "PRICE_FIELD": [
+        "MISSING"
+      ]
+    }
+  },
+  {
+    "fixtureId": "price_ambiguous",
+    "operations": {
+      "PRICE_UPDATE": "BLOCK",
+      "STOCK_UPDATE": "PASS"
+    },
+    "changedRuleIds": [
+      "PRICE_FIELD"
+    ],
+    "requiredCodes": {
+      "PRICE_FIELD": [
+        "AMBIGUOUS"
+      ]
+    }
+  },
+  {
+    "fixtureId": "price_repurposed",
+    "operations": {
+      "PRICE_UPDATE": "BLOCK",
+      "STOCK_UPDATE": "PASS"
+    },
+    "changedRuleIds": [
+      "PRICE_FIELD"
+    ],
+    "requiredCodes": {
+      "PRICE_FIELD": [
+        "NAME_MISMATCH"
+      ]
+    }
+  },
+  {
+    "fixtureId": "stock_disabled",
+    "operations": {
+      "PRICE_UPDATE": "PASS",
+      "STOCK_UPDATE": "BLOCK"
+    },
+    "changedRuleIds": [
+      "STOCK_FIELD"
+    ],
+    "requiredCodes": {
+      "STOCK_FIELD": [
+        "DISABLED",
+        "NOT_EDITABLE"
+      ]
+    }
+  },
+  {
+    "fixtureId": "login_required",
+    "operations": {
+      "PRICE_UPDATE": "BLOCK",
+      "STOCK_UPDATE": "BLOCK"
+    },
+    "changedRuleIds": null,
+    "requiredCodes": {
+      "AUTH": [
+        "AUTH_REQUIRED"
+      ]
+    }
+  },
+  {
+    "fixtureId": "wrong_product",
+    "operations": {
+      "PRICE_UPDATE": "BLOCK",
+      "STOCK_UPDATE": "BLOCK"
+    },
+    "changedRuleIds": null,
+    "requiredCodes": {
+      "PRODUCT": [
+        "CONTEXT_MISMATCH"
+      ]
+    }
+  },
+  {
+    "fixtureId": "price_button_changed",
+    "operations": {
+      "PRICE_UPDATE": "BLOCK",
+      "STOCK_UPDATE": "PASS"
+    },
+    "changedRuleIds": [
+      "PRICE_BUTTON"
+    ],
+    "requiredCodes": {
+      "PRICE_BUTTON": [
+        "MISSING"
+      ]
+    }
+  },
+  {
+    "fixtureId": "price_type_changed",
+    "operations": {
+      "PRICE_UPDATE": "BLOCK",
+      "STOCK_UPDATE": "PASS"
+    },
+    "changedRuleIds": [
+      "PRICE_FIELD"
+    ],
+    "requiredCodes": {
+      "PRICE_FIELD": [
+        "TYPE_MISMATCH"
+      ]
+    }
+  }
+]

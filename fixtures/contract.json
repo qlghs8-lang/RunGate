@@ -1,0 +1,75 @@
+{
+  "contractId": "product_edit",
+  "version": 1,
+  "common": [
+    {
+      "id": "PAGE",
+      "kind": "CONTEXT",
+      "expectedTag": "div",
+      "attribute": "data-page-id",
+      "expectedValue": "PRODUCT_EDIT"
+    },
+    {
+      "id": "PRODUCT",
+      "kind": "CONTEXT",
+      "expectedTag": "div",
+      "attribute": "data-product-id",
+      "expectedValue": "P-100"
+    },
+    {
+      "id": "AUTH",
+      "kind": "AUTH",
+      "expectedTag": "div",
+      "attribute": "data-state",
+      "expectedValue": "AUTHENTICATED"
+    }
+  ],
+  "operations": [
+    {
+      "id": "PRICE_UPDATE",
+      "label": "상품 가격 수정",
+      "rules": [
+        {
+          "id": "PRICE_FIELD",
+          "kind": "FIELD",
+          "label": "판매 가격",
+          "expectedTag": "input",
+          "expectedType": "number",
+          "expectedName": "price",
+          "requiredEditable": true
+        },
+        {
+          "id": "PRICE_BUTTON",
+          "kind": "BUTTON",
+          "label": "가격 저장",
+          "role": "button",
+          "expectedTag": "button",
+          "expectedType": "button"
+        }
+      ]
+    },
+    {
+      "id": "STOCK_UPDATE",
+      "label": "상품 재고 수정",
+      "rules": [
+        {
+          "id": "STOCK_FIELD",
+          "kind": "FIELD",
+          "label": "재고 수량",
+          "expectedTag": "input",
+          "expectedType": "number",
+          "expectedName": "stock",
+          "requiredEditable": true
+        },
+        {
+          "id": "STOCK_BUTTON",
+          "kind": "BUTTON",
+          "label": "재고 저장",
+          "role": "button",
+          "expectedTag": "button",
+          "expectedType": "button"
+        }
+      ]
+    }
+  ]
+}
